@@ -1,0 +1,3 @@
+[submodule "quran-landing"]
+	path = quran-landing
+	url = https://github.com/siabdel25/quran-landing.git
